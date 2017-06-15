@@ -1,4 +1,4 @@
-You can have Burro run as a service on Pi boot. To do this, you'll need to create a new service file for Burro at `/etc/systemd/system/`:
+You can have Burro run as a service on Pi bootup. To do this, you'll need to create a new service file for Burro at `/etc/systemd/system/`:
 
     sudo nano /etc/systemd/system/burro.service
 
