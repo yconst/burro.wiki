@@ -15,7 +15,7 @@ Below are the packages that will be installed system-wide, using `apt-get instal
 - `libhdf5-dev`
 - `python-h5py`
 
-And below are the libraries that will be installed in a Python virtual environment using `pip install`:
+Please note that Burro will run `apt-get` with root privileges in order to install the above packages. Below are the libraries that will be installed in a Python virtual environment using `pip install`:
 
 - `docopt`
 - `setuptools`
