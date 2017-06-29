@@ -5,22 +5,25 @@ Here's a brief explanation of all configuration options that reside in `burro/co
     THROTTLE_CHANNEL = 2
 The RC channel for Throttle
 
-
     YAW_CHANNEL = 0
 The RC channel for Yaw (i.e. steering)
-
 
     ARM_CHANNEL = 4
 The RC channel for arming (i.e. "activating" the vehicle")
 
 
+***
+
 ### Recording
 
     THROTTLE_RECORD_LIMIT = 0.01
-The throttle threshold to trigger recording ( 0.01 corresponds to 
+The throttle threshold to trigger recording (0.01 corresponds to 1%)
 
     SESSION_DIR = "/home/pi/burro_sessions"
 The directory to save recordings. Each session will be saved in a separate subdirectory.
+
+
+***
 
 ### Sensors
 
@@ -36,6 +39,8 @@ The horizontal field of view of the camera sensor.
     CAMERA_OUTPUT_RANGE = (0, 255)
 The value range that is output for each channel of R, G, B from the camera.
 
+
+***
 
 ### Vehicle
 
