@@ -5,8 +5,10 @@ Here's a brief explanation of all configuration options that reside in `burro/co
     THROTTLE_CHANNEL = 2
 The RC channel for Throttle
 
+
     YAW_CHANNEL = 0
 The RC channel for Yaw (i.e. steering)
+
 
     ARM_CHANNEL = 4
 The RC channel for arming (i.e. "activating" the vehicle")
