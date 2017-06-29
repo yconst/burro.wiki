@@ -54,6 +54,8 @@ Maximum (physical) steering angle of the car. Used for saving accurate steering 
 Drift compensation at the output of the steering. This is the P (proportional) component of the controller. 
 
 
+***
+
 ### Models
 
     MODEL_INPUT_RANGE = (0, 1)
