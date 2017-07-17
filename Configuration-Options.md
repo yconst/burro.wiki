@@ -65,4 +65,7 @@ The range of inputs for each channel of R, G, B of the Keras model
 The size (i.e. category count) of the model output
 
     KERAS_AVERAGE_FACTOR = 0.8
-The averaging factor applied after the output of the Keras model.
+
+This option controls the averaging factor `b` applied after the output of the Keras model.
+
+Burro applies averaging to the Keras model output, to prevent excessive jitter at the output. Averaging is in the form `w(t)=b*w(t) + (1-b)*w(t-1). 
