@@ -42,7 +42,7 @@ The value range that is output for each channel of R, G, B from the camera.
 
 ***
 
-### Vehicle
+### Vehicle - Ackermann Steering
 
     REVERSE_STEERING = False
 Use to reverse servo commands for steering
@@ -53,6 +53,28 @@ Maximum (physical) steering angle of the car. Used for saving accurate steering 
     DRIFT_GAIN = 0.15
 Drift compensation at the output of the steering. This is the P (proportional) component of the controller. 
 
+
+***
+
+### Vehicle - Differential Steering
+
+    LEFT_MOTOR_TERMINAL = 1
+Terminal for the left wheel motor.
+
+    RIGHT_MOTOR_TERMINAL = 2
+Terminal for the right wheel motor.
+
+    LEFT_MOTOR_MULT = 1.0
+Throttle multiplier for the left motor.
+
+    RIGHT_MOTOR_MULT = 1.0
+Throttle multiplier for the right motor.
+
+    LEFT_MOTOR_REVERSE = False
+Reverse option for the left motor.
+
+    RIGHT_MOTOR_REVERSE = False
+Reverse option for the right motor.
 
 ***
 
