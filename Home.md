@@ -1,4 +1,6 @@
-Welcome to the burro wiki!
+**Welcome to the burro wiki!**
+
+***
 
 Here's a few topics to get you started:
 
