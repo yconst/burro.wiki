@@ -12,6 +12,6 @@ Here's a few topics to get you started:
 
 ***
 
-Below are linked two parts of a blog post outlining the design and implementation of an autonomous RC car using Burro:
+Linked below are two parts of a blog post that outline the design and implementation of an autonomous RC car using Burro:
 
 [Part 1](http://unmannedbuild.yconst.com/2017/04/02/build-an-autonomous-car-with-rpi-and-donkey-part-i-the-hardware/), [Part 2](http://unmannedbuild.yconst.com/2017/06/01/build-and-autonomous-car-with-rpi-navio2-and-tensorflowkeras-part-ii-the-software/)
