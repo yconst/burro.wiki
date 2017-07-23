@@ -9,3 +9,9 @@ Here's a few topics to get you started:
 [Configuration Options](https://github.com/yconst/burro/wiki/Configuration-Options)
 
 [Running as Service](https://github.com/yconst/burro/wiki/Run-as-Service-on-Bootup)
+
+***
+
+Two parts of a blog post below outlining the design and implementation of an autonomous RC car using Burro:
+
+[Part 1](http://unmannedbuild.yconst.com/2017/04/02/build-an-autonomous-car-with-rpi-and-donkey-part-i-the-hardware/), [Part 2](http://unmannedbuild.yconst.com/2017/06/01/build-and-autonomous-car-with-rpi-navio2-and-tensorflowkeras-part-ii-the-software/)
