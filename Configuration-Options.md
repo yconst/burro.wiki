@@ -1,3 +1,5 @@
+TODO: This needs updating as per the last version.
+
 Here's a brief explanation of all configuration options that reside in `burro/config.py`:
 
 ### RC Control
