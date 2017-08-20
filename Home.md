@@ -6,6 +6,8 @@ Here's a few topics to get you started:
 
 [Configuring Burro](https://github.com/yconst/burro/wiki/Configuring)
 
+[Controlling Burro](https://github.com/yconst/burro/wiki/Control-a-Burro-car-using-the-F710-Gamepad)
+
 [Configuration Options](https://github.com/yconst/burro/wiki/Configuration-Options)
 
 [Running as Service](https://github.com/yconst/burro/wiki/Run-as-Service-on-Bootup)
