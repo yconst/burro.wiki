@@ -1,0 +1,1 @@
+![Adafruit Motor HAT Connection diagram](https://raw.githubusercontent.com/wiki/yconst/burro/images/adafruit_setup_.png)
