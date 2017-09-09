@@ -4,6 +4,7 @@
 
 Here's a few topics to get you started:
 
+Connection diagrams [using NAVIO2 HAT](https://github.com/yconst/burro/wiki/Connection-diagram-using-the-NAVIO2-HAT) and [using Adafruit Motor HAT](https://github.com/yconst/burro/wiki/Connection-diagram-using-the-Adafruit-Motor-HAT)
 [Configuring Burro](https://github.com/yconst/burro/wiki/Configuring)
 
 Controlling Burro [with Gamepad](https://github.com/yconst/burro/wiki/Control-a-Burro-car-using-the-F710-Gamepad) and [RC transmitter](https://github.com/yconst/burro/wiki/Control-a-Burro-car-using-RC)
