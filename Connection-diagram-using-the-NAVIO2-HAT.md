@@ -1,0 +1,1 @@
+![NAVIO2 Connection diagram](https://raw.githubusercontent.com/wiki/yconst/burro/images/navio_setup.png)
