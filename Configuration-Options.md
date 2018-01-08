@@ -1,4 +1,4 @@
-PLEASE NOTE: The information below is outdated. Configuration files for Burro are now located in the `config/` module. The defaults are contained in `config/defaults.ini`.
+**PLEASE NOTE: The information below is outdated. Configuration files for Burro are now located in the `config/` module. The defaults are contained in `config/defaults.ini`.**
 
 Here's a brief explanation of all configuration options that reside in `burro/config.py`:
 
